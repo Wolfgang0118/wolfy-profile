@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wolfy 的个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 40px 30px;
+            text-align: center;
+            color: white;
+        }
+
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin: 0 auto 20px;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            overflow: hidden;
+        }
+
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .name {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            color: #667eea;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .section-title .icon {
+            font-size: 24px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .info-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .info-label {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 5px;
+        }
+
+        .info-value {
+            font-size: 16px;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .about-text {
+            line-height: 1.8;
+            color: #555;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .hobbies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .hobby-tag {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .photo-placeholder {
+            aspect-ratio: 1;
+            background: #f0f0f0;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ccc;
+            font-size: 30px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .photo-placeholder:hover {
+            transform: scale(1.05);
+        }
+
+        .photo-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .contact-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 12px;
+            background: #f8f9fa;
+        }
+
+        @media (max-width: 480px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .name {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="avatar">
+                <!-- 替换下面的 emoji 为你的照片：<img src="your-photo.jpg" alt="头像"> -->
+                🐉
+            </div>
+            <h1 class="name">Wolfy</h1>
+            <p class="tagline">成都人 · 厦门生活 · 寻找那个特别的你</p>
+        </div>
+
+        <div class="content">
+            <!-- 基本信息 -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="icon">📋</span>
+                    基本信息
+                </h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-label">年龄</div>
+                        <div class="info-value">31 岁</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">家乡</div>
+                        <div class="info-value">四川成都 🌶️</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">现居</div>
+                        <div class="info-value">福建厦门 🌊</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">状态</div>
+                        <div class="info-value">认真找对象 💕</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">职业</div>
+                        <div class="info-value">【待补充】</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">身高</div>
+                        <div class="info-value">【待补充】cm</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 关于我 -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="icon">👤</span>
+                    关于我
+                </h2>
+                <div class="about-text">
+                    你好呀！我是 Wolfy，一个从成都来到厦门生活的男生。
+                    <br><br>
+                    在厦门已经待了一年半，渐渐爱上了这座海滨城市的慢节奏。工作之余，最喜欢去海边走走，或者找个咖啡店坐一下午。
+                    <br><br>
+                    性格比较随和，喜欢简单真诚的生活方式。希望能遇到一个可以一起分享生活点滴的人，一起看海、一起旅行、一起品尝美食。
+                    <br><br>
+                    <strong>【待补充】</strong> 你可以添加更多关于你的信息：职业、性格特点、期待的另一半等...
+                </div>
+            </div>
+
+            <!-- 兴趣爱好 -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="icon">❤️</span>
+                    兴趣爱好
+                </h2>
+                <div class="hobbies">
+                    <span class="hobby-tag">☕ 咖啡</span>
+                    <span class="hobby-tag">✈️ 旅行</span>
+                    <span class="hobby-tag">🌞 晒太阳</span>
+                    <span class="hobby-tag">♨️ 泡温泉</span>
+                    <span class="hobby-tag">🌊 海边散步</span>
+                    <span class="hobby-tag">🎵 听音乐</span>
+                    <span class="hobby-tag">🍲 美食探索</span>
+                    <!-- 可以添加更多爱好 -->
+                </div>
+            </div>
+
+            <!-- 照片墙 -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="icon">📸</span>
+                    生活瞬间
+                </h2>
+                <div class="photo-grid">
+                    <div class="photo-placeholder">🏖️</div>
+                    <div class="photo-placeholder">☕</div>
+                    <div class="photo-placeholder">✈️</div>
+                </div>
+                <p style="text-align: center; color: #888; font-size: 12px; margin-top: 10px;">
+                    💡 可以把照片文件放在同目录下，然后替换上面的 emoji 为 &lt;img src="photo1.jpg"&gt;
+                </p>
+            </div>
+
+            <!-- 期待的另一半 -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="icon">💕</span>
+                    期待的你
+                </h2>
+                <div class="about-text">
+                    <strong>【待补充】</strong> 在这里描述你期待的另一半类型，比如：
+                    <br><br>
+                    • 年龄范围、性格特点
+                    <br>
+                    • 兴趣爱好、生活方式
+                    <br>
+                    • 对感情的期待
+                    <br><br>
+                    <em>例：希望你是个温柔善良的女生，喜欢笑，对生活有热情。可以一起探索美食、一起旅行，也能安静地待在一起各做各的事...</em>
+                </div>
+            </div>
+
+            <!-- 联系方式 -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="icon">💌</span>
+                    联系我
+                </h2>
+                <p style="color: #555; margin-bottom: 15px;">
+                    如果觉得我们还挺合适的，欢迎联系我～
+                </p>
+                <!-- 替换下面的 # 为你的微信号或其他联系方式 -->
+                <a href="#" class="contact-btn">💬 加微信了解更多</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            Made with ❤️ by Wolfy
+        </div>
+    </div>
+</body>
+</html>
